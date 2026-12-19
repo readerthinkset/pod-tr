@@ -1,0 +1,30 @@
+{
+ "brand": "VELOCITY TURKISH",
+ "language": "Turkish",
+ "native_label": "TÜRKÇE",
+ "level": "A2",
+ "speaking": "konuşuyor",
+ "listening": "dinliyor",
+ "host1": "EMRE",
+ "host2": "ELIF",
+ "site": "velocityturkish.com",
+ "accent": [
+  255,
+  170,
+  190
+ ],
+ "accent2": [
+  225,
+  60,
+  90
+ ],
+ "text_keys": [
+  "target"
+ ],
+ "translit_key": null,
+ "script_font": null,
+ "shape": false,
+ "rtl": false,
+ "spaced": true,
+ "lang_tag": "tr"
+}
